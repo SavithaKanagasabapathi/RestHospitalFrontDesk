@@ -1,0 +1,10 @@
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Dentist', 'Saba', 'Monday,Wednesday,Friday', '9 to 18', 'Y', 101);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Dentist', 'Aruna', 'Tuesday,Thursday,Saturday,Sunday', '18 to 20', 'Y', 102);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Opthalmologist', 'Chintha', 'Monday,Wednesday,Friday', '9 to 18', 'Y', 101);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Opthalmologist', 'Parthi', 'Tuesday,Thursday,Saturday,Sunday', '18 to 20', 'Y', 102);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Orthologist', 'Saroja', 'Monday,Wednesday,Friday', '9 to 18', 'Y', 101);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Orthologist', 'Kalyan', 'Tuesday,Thursday,Saturday,Sunday', '18 to 20', 'Y', 102);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Cardiologist', 'Sriram', 'Monday,Friday', '6 to 9', 'Y', 101);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Cardiologist', 'Ashika', 'Tuesday,Thursday', '9 to 12', 'Y', 102);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Cardiologist', 'Nithi', 'Wednesday,Sunday', '12 to 18', 'Y', 103);
+insert into specialist(type, name, available_day, available_time, is_available, hospital_id) values('Cardiologist', 'Harshu', 'Saturday,Sunday', '18 to 20', 'Y', 104);

@@ -1,0 +1,25 @@
+hospital:
+  host: localhost
+  port: 8080
+server:
+  port: 8080
+spring:
+  application:
+    name: hospital
+  data:
+    jpa:
+      repositories:
+        bootstrap-mode: default
+  datasource:
+    url: jdbc:h2:mem:testdb
+  h2:
+    console:
+      enabled: true
+  jpa:
+    show-sql: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+
